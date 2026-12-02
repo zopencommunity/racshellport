@@ -43,7 +43,7 @@ zopen_install()
   for cmd in build/zos/adduser build/zos/altuser build/zos/deleteuser \
               build/zos/listuser build/zos/searchusers build/zos/compareusers \
               build/zos/resume build/zos/revoke build/zos/resetpassword \
-              build/zos/resetpassphrase build/zos/addgroup build/zos/altgroup \
+              build/zos/resetphrase build/zos/addgroup build/zos/altgroup \
               build/zos/deletegroup build/zos/listgroup build/zos/searchgroups \
               build/zos/comparegroups build/zos/connect build/zos/remove \
               build/zos/adddataset build/zos/altdataset build/zos/deletedataset \
@@ -53,7 +53,8 @@ zopen_install()
               build/zos/listresource build/zos/searchresource \
               build/zos/permitresource build/zos/deletepermitresource \
               build/zos/addkeyring build/zos/deletekeyring build/zos/listkeyring \
-              build/zos/racfctl build/zos/rrsflist; do
+              build/zos/racfctl build/zos/rrsflist \
+              build/zos/contain build/zos/groupchart; do
     cp "${cmd}" "${ZOPEN_INSTALL_DIR}/bin/" 2>/dev/null || true
   done
 }
